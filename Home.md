@@ -60,4 +60,4 @@ Le projet utilise une combinaison de pièces imprimées 3D, de pièces de bois d
 Bonne chance et amusez-vous, ce projet fut très plaisant à faire et si vous avez des questions n'hésitez pas !
 
 ## 5. Licence
-Licence de [MIT](LICENSE).
+Licence de [MIT](https://github.com/Cloclo222/StringUs/blob/main/LICENSE).
