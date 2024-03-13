@@ -1,23 +1,33 @@
 # Bienvenue au WikiHow de StringUS! 
-­StringUs est un projet de S4 open source fait par les étudiants en génie robotique de la 68ᵉ promotion. Le but est de faire un robot Scara qui crée du "String art" à partir d'images numériques et de rendre le tout accessible pour n'importe qui avec de l'intérêt !
+­StringUs est un projet de S4 open source fait par les étudiants en génie robotique de la 68ᵉ promotion. Le but est de faire un robot Scara qui crée du "String art" à partir d'images numériques et de rendre le tout accessible pour n'importe qui avec de l'intérêt !:shipit:
 
 # (Mettre une photo du modèle réel)
 <img src="https://github.com/Cloclo222/StringUs/blob/0661b0e87b42db8224cb183debad8b94f7c75bdf/Documents/Images/AssemblageStringUS.png" width="512"/>
 
-
-# Table des matières
-1. Explications générales
-2. Contenu logiciel
-3. Composantes physiques
-4. Assemblage du projet
-5. Conclusion
-6. Licence
-
 ## 1. Contenu logiciel
+La section suivante couvre l'installation des logiciels et des librairies nécessaires à la compilation du code.
 
-### 1.1 Installer le code
-### 1.2 Utiliser l'interface utilisateur
-### 1.3 Tester les paramètres avec le montage
+### 1.1 Installation de Arduino IDE
+
+Afin d'installer Arduino IDE et les librairies nécessaires pour coder les moteurs, il suffit de suivre les étapes suivantes :
+
+1. Télécharger l'application Arduino IDE [ici](https://www.arduino.cc/en/software)
+2. Ouvrir l'application et se rendre dans *Fichier*, puis *Préférences*
+3. Dans la section *URL de gestionnaire de cartes supplémentaires*, rajouter la ligne suivante:
+	`https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json`
+4. Confirmer les changements en pressant *OK* dans le bas à droite de l'écran.
+5. Enfin, installer les librairies Motorcontrole dans la section *Outils* puis *Type de carte* et *Gestionnaire de carte*. Taper OpenCR dans la barre de recherche et installer les librairies.
+
+### 1.2 Installation des librairies pour OpenCR
+
+Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'installer quelques librairies selon les étapes suivantes :
+
+1. Ouvrir l'application Arduino IDE et se rendre dans *Croquis*, puis *Inclure une bibliothèque* et sélectionner *Gestionnaires de bibliothèques*
+
+2. Rentrer *Dynamixel* dans la barre de recherche
+
+3. Installer les libraires
+
 
 ## 2. Composantes physiques
 ### 2.1 Découpage de bois
