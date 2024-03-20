@@ -58,7 +58,7 @@ Le projet utilise une combinaison de pièces imprimées 3D, de pièces de bois d
 
 
 >[!WARNING]
->C'est vraiment désagréable installer les clous, mais ca vaut la peine :)
+>C'est vraiment ardu installer les clous, mais ca vaut la peine :)
 
 ## 4. Conclusion
 Bonne chance et amusez-vous, ce projet fut très plaisant à faire et si vous avez des questions n'hésitez pas !
