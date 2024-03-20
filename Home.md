@@ -1,7 +1,7 @@
 # Bienvenue au WikiHow de StringUS! 
 ­StringUs est un projet de S4 open source fait par les étudiants en génie robotique de la 68ᵉ promotion. Le but est de faire un robot Scara qui crée du "String art" à partir d'images numériques et de rendre le tout accessible pour n'importe qui avec de l'intérêt ! :shipit:
 
-# (Mettre une photo du modèle réel)
+# Aperçu du résultat final
 <img src="https://github.com/Cloclo222/StringUs/blob/0661b0e87b42db8224cb183debad8b94f7c75bdf/Documents/Images/AssemblageStringUS.png" width="512"/>
 
 ## 1. Contenu logiciel
