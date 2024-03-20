@@ -53,7 +53,7 @@ L'ensemble des pièces se trouve dans les documents dans la section imprimante 3
 
 ## 3. Assemblage
 Le projet utilise une combinaison de pièces imprimées 3D, de pièces de bois découpées et de pièces achetées pour fonctionner. Ainsi, une fois que tout le matériel est réuni, il est possible de se fier aux assemblages dans les documents pour savoir comment tout installer ensemble. L'emplacement de chaque pièce et de chaque connexion est indiqué dans ceux-ci. Finalement, après avoir monté le tout et avoir mis en place le code sur l'ordinateur, il faut se connecter à l'Arduino et commencer à s'amuser ! Voici un aperçu de l'assemblage final disponible en dessin 3D avec ce lien : 
-[Assemblage Final](https://cad.onshape.com/documents/91aa6f5282469d621880e4c3/w/108fc3f411dfcb75000f2b82/e/e4ecfa2abfe98f153ec541dd?fbclid=IwAR1uVYIT5DBHl3PkxAtijK83YBwvrw2Mj-2HzQdl_9T36fe_8G6nhxk8AS4) 
+[Assemblage Final](https://cad.onshape.com/documents/91aa6f5282469d621880e4c3/w/108fc3f411dfcb75000f2b82/e/6b85a1c0d38f101a834de724) 
 
 
  
