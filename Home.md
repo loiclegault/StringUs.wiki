@@ -38,17 +38,17 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 
 ## 2. Composantes physiques
 ### 2.1 Découpage de bois
->Dans le dossier _Documents/Materiel/DecoupeDeBois_
+>Dans le [dossier](https://github.com/Cloclo222/StringUs/tree/main/Documents/Materiel/DecoupeDeBois) _Documents/Materiel/DecoupeDeBois_
 
 La pièce intitulée _BaseBois.STL_ contient toutes les dimensions de la grande planche qui supporte l'ensemble du projet. Il est possible d'usiner l'ensemble à la main comme nous avons fait ou bien de le séparer en plusieurs morceaux pour le faire à la découpe laser. Pour le faire à la main, il est recommandé de pré-percer les trous pour ne pas briser la planche. Le premier modèle de planche fut découpé à la main, mais pour les autres itérations la planche était découpée au laser pour plus de simplicité et d'efficacité.
 
 ### 2.2 Commande de matériel
->Dans le dossier _Documents/Materiel/Consommables_
+>Dans le [dossier](https://github.com/Cloclo222/StringUs/tree/main/Documents/Materiel/Consommables) _Documents/Materiel/Consommables_
 
 Pour ce matériel, il faut le commander en ligne soit avec McMasterCarr, Amazon ou bien un magasin de matériel. Certaines pièces étaient fournies dans le cadre de ce projet, mais à l'aide de la documentation dans le dossier, il est possible de tout retrouver facilement en ligne.
 
 ### 2.3 Imprimante 3D
->Dans le dossier _Documents/Materiel/Imprimante3D_
+>Dans le [dossier](https://github.com/Cloclo222/StringUs/tree/main/Documents/Materiel/Imprimante3D) _Documents/Materiel/Imprimante3D_
 
 L'ensemble des pièces se trouve dans les documents dans la section imprimante 3D. Presque toutes les pièces rentrent dans une imprimante de même ou plus grande dimension qu'une Ultimaker S3 (Les dimensions d'une Anycubic Mega X ou plus est nécessaire pour les _Cercle_1sur5.STL_). Si certaines pièces sont trop grandes pour votre imprimante, il est toujours possible de les séparer en sous-sections. En ce qui concerne les paramètres de l'imprimante, un remplissage de 15% avec tous les supports fonctionne très bien.
 > [!TIP]
@@ -71,7 +71,8 @@ Le projet utilise une combinaison de pièces imprimées 3D, de pièces de bois d
 
 
 ## 4. Conclusion
-Bonne chance et amusez-vous, ce projet fut très plaisant à faire et si vous avez des questions n'hésitez pas !
+Finalement, si l'équipe de StringUS avait à revoir un aspect du projet, ce serait le choix de moteur. Par exemple, des moteurs pas à pas seraient beaucoup mieux pour le contrôle et la précision du robot. En effet, les moteurs Dynamixels emmènent beaucoup de problèmes et de complexité pour peu d'avantages comparée à ceux-ci. Bonne chance et amusez-vous, ce projet fut très plaisant à faire et si vous avez des questions n'hésitez pas !
+Cependant, si l'équipe de StringUS avait à revoir un aspect du projet, ce serait le choix de moteur. En effet, des moteurs pas à pas seraient beaucoup mieux pour le contrôle et la précision du robot. En effet, les moteurs Dynamixels emmènent beaucoup de problèmes et de complexité pour peu d'avantages.
 
 
 ## 5. Licence
