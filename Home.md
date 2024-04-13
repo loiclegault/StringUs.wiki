@@ -35,16 +35,22 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 
 ### 1.5 Utilisation du GUI
 
-####1.5.1 Instaler les libraires
+#### 1.5.1 Instaler les libraires
 Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL de la librairie Image
 
-####1.5.2 Fenêtre Principale
+#### 1.5.2 Fenêtre Principale
 La fenêtre principale est la page d'accueil du GUI. Par celle-ci, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
 
 <img src="https://github.com/Cloclo222/StringUs/blob/0661b0e87b42db8224cb183debad8b94f7c75bdf/Documents/Images/AssemblageStringUS.png" width="512"/>
 
+#### 1.5.2 Fenêtre Paramètres Avancés
+Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poid du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage et le redimenssionnage
 
+>[!WARNING]
+>Il est conseillé de bien connaitre ces paramètres avant de les modifiers. 
 
+#### 1.5.2 Fenêtre Progression
+C'est dans cette fenêtre que l'état de la progression est affiché. Il est possible de visualier ou devrait être le robot dans le processus et de mettre sur pause le robot. C'est aussi dans cette fenêtre que la couleur à changer sera affiché. Lorsque celle-ci sera affiché, le robot se mettra sur pause automatiquement. Il faudra ensuite changer la couleur et cliquer sur « Resume » pour repartir le robot. 
 
 ## 2. Composantes physiques
 ### 2.1 Découpage de bois
