@@ -33,6 +33,16 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 
 ### 1.4 Utilisation du code
 
+### 1.5 Utilisation du GUI
+
+####1.5.1 Instaler les libraires
+Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL de la librairie Image
+
+####1.5.2 Fenêtre Principale
+La fenêtre principale est la page d'accueil du GUI. Par celle-ci, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
+
+<img src="https://github.com/Cloclo222/StringUs/blob/0661b0e87b42db8224cb183debad8b94f7c75bdf/Documents/Images/AssemblageStringUS.png" width="512"/>
+
 
 
 
