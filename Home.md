@@ -47,10 +47,14 @@ La fenêtre principale est la page d'accueil du GUI. Par celle-ci, il est possib
 Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poid du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage et le redimenssionnage
 
 >[!WARNING]
->Il est conseillé de bien connaitre ces paramètres avant de les modifiers. 
+>Il est conseillé de bien connaitre ces paramètres avant de les modifiers.
+
+<img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/PA_window.jpg" width="512"/> 
 
 #### 1.5.2 Fenêtre Progression
 C'est dans cette fenêtre que l'état de la progression est affiché. Il est possible de visualier ou devrait être le robot dans le processus et de mettre sur pause le robot. C'est aussi dans cette fenêtre que la couleur à changer sera affiché. Lorsque celle-ci sera affiché, le robot se mettra sur pause automatiquement. Il faudra ensuite changer la couleur et cliquer sur « Resume » pour repartir le robot. 
+
+<img src="https://github.com/Cloclo222/StringUs/blob/0661b0e87b42db8224cb183debad8b94f7c75bdf/Documents/Images/AssemblageStringUS.png" width="512"/>
 
 ## 2. Composantes physiques
 ### 2.1 Découpage de bois
