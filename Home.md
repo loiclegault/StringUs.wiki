@@ -29,14 +29,52 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 
 3. Installer les libraires
 
-### 1.3 Installation de logiciels supplémentaires? (Emile/Guillaume)
+### 1.3 Librairies nécessaires
+- PyQt5
+- opencv-python
+- csv
+- numpy
+- pillow
+- scipy
+- imageio-ffmpeg
+- numba
+- pandas
+- pyserial
+- qimage2ndarray (pip install)
+
 
 ### 1.4 Utilisation du code
+Pour démarrer le GUI, executer le script StringUS/GUI/STRINGUS_GUI.py
+
+Pour calibrer le robot, executer le script StringUS/stringus_code_IDE/COM_python_arduino_UART/SerialArduinoCom/SCARA_COM.py
+
+Dans la section main du script, décomenter les lignes désirées.
+
+```python
+if __name__ == "__main__":`
+    scara_com = SCARA_COM(7) # assurer de mettre le port spécifique à votre ordis en paramètre
+    scara_com.envoie_commande("{C2 491}") # C2 tourne la table
+    scara_com.envoie_commande("{C1 1919 2832}") # C1 bouge les bras
+
+    # décomenter seulement une des deux fonction si dessous
+    scara_com.calibrate_contour_seq() # mesure les 3 encodeurs a chaque touche enter
+    #scara_com.manual_measure_dxl() # permet de bouger les bras et print() 100 valeurs de positions
+```
+Le script ci-dessus sert uniquement à mesurer en pulses d'encodeurs les déplacements désirés. Il faut ensuite modifier les valeurs dans : StringUS/stringus_code_IDE/stringus_code_IDE/src/Scara/scara.h
+
+Les étapes à suivre pour calibrer le robot sont
+- Définir la zone de travail du robot(`Scara.range`). Càd, combien de clous vers la gauche et la droite vat-il se déplacer (environs 1/8 du nombre de clous total est recommandé). ex: Table de 210 clous, zone de travail de 26 clous, encodeur avec 4096 pulse par rev -> `int range = 4096/210*26;`
+
+- Définir la position d'approche du robot à gauche et à droite. Utilisé la fonction `scara_com.manual_measure_dxl()` pour mesurer une position addéquate et modifier `Scara.jointDefaultLeft` et `Scara.jointDefaultRight` en conséquence.
+
+- Définir la séquence de contour du clous pour le coté gauche et droit. Utilisé la fonction `scara_com.envoie_commande("{C1 G D}")` (remplacer G et D par les valeur de `Scara.jointDefaultLeft` si vous calibrer le coté gauche et `Scara.jointDefaultRight` pour le coté droit). Ensuite la fonction `scara_com.manual_measure_dxl()` va permettre de manuellement déplacer les bras autours du clous et print() dans le terminal 100 positions de joints. Il suffit de copier et coller ces valeurs dans `Scara.seqClou[0]` pour la séquence de gauche et `Scara.seqClou[1]` pour la séquence de droite.
+
+- Recompiler et re-upload le code dans l'arduino pour enregistrer les modifications faites dans Scara.h    
 
 ### 1.5 Utilisation du GUI
 
 #### 1.5.1 Instaler les libraires
-Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL de la librairie Image
+Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL
 
 #### 1.5.2 Fenêtre Principale
 La fenêtre principale est la page d'accueil du GUI. Par celle-ci, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
