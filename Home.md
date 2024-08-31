@@ -43,46 +43,25 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 - qimage2ndarray (pip install)
 
 
-### 1.4 Utilisation du code
+### 1.4 Démarrage du GUI
 Pour démarrer le GUI, executer le script StringUS/GUI/STRINGUS_GUI.py
-
-Pour calibrer le robot, executer le script StringUS/stringus_code_IDE/COM_python_arduino_UART/SerialArduinoCom/SCARA_COM.py
-
-Dans la section main du script, décomenter les lignes désirées.
-
-```python
-if __name__ == "__main__":`
-    scara_com = SCARA_COM(7) # assurer de mettre le port spécifique à votre ordis en paramètre
-    scara_com.envoie_commande("{C2 491}") # C2 tourne la table
-    scara_com.envoie_commande("{C1 1919 2832}") # C1 bouge les bras
-
-    # décomenter seulement une des deux fonction si dessous
-    scara_com.calibrate_contour_seq() # mesure les 3 encodeurs a chaque touche enter
-    #scara_com.manual_measure_dxl() # permet de bouger les bras et print() 100 valeurs de positions
-```
-Le script ci-dessus sert uniquement à mesurer en pulses d'encodeurs les déplacements désirés. Il faut ensuite modifier les valeurs dans : StringUS/stringus_code_IDE/stringus_code_IDE/src/Scara/scara.h
-
-Les étapes à suivre pour calibrer le robot sont
-- Définir la zone de travail du robot(`Scara.range`). Càd, combien de clous vers la gauche et la droite vat-il se déplacer (environs 1/8 du nombre de clous total est recommandé). ex: Table de 210 clous, zone de travail de 26 clous, encodeur avec 4096 pulse par rev -> `int range = 4096/210*26;`
-
-- Définir la position d'approche du robot à gauche et à droite. Utilisé la fonction `scara_com.manual_measure_dxl()` pour mesurer une position addéquate et modifier `Scara.jointDefaultLeft` et `Scara.jointDefaultRight` en conséquence.
-
-- Définir la séquence de contour du clous pour le coté gauche et droit. Utilisé la fonction `scara_com.envoie_commande("{C1 G D}")` (remplacer G et D par les valeur de `Scara.jointDefaultLeft` si vous calibrer le coté gauche et `Scara.jointDefaultRight` pour le coté droit). Ensuite la fonction `scara_com.manual_measure_dxl()` va permettre de manuellement déplacer les bras autours du clous et print() dans le terminal 100 positions de joints. Il suffit de copier et coller ces valeurs dans `Scara.seqClou[0]` pour la séquence de gauche et `Scara.seqClou[1]` pour la séquence de droite.
-
-- Recompiler et re-upload le code dans l'arduino pour enregistrer les modifications faites dans Scara.h    
 
 ### 1.5 Utilisation du GUI
 
-#### 1.5.1 Instaler les libraires
+#### 1.5.1 Installer les libraires
 Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL
 
 #### 1.5.2 Fenêtre Principale
-La fenêtre principale est la page d'accueil du GUI. Par celle-ci, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
+La fenêtre principale est la page d'accueil du GUI. Lors de la première initialisation du robot ou lors d'un changement de table tournante (changement d'oeuvre), il faut procéder à la calibration du robot. Après avoir démarré le GUI, il est nécessaire de sélectionner le port de communication entre l'ordinateur utilisé et l'arduino. Pour ce faire, sous l'onglet "Tools", choisir "Connection Port". Normalement, l'option "Auto" devrait automatiquement trouver le port relié au microcontrôleur. Au cas où ca ne fonctionne pas, et que l'arduino est bien relié à l'ordinateur par un câble USB-C permettant la communication de données (càd, pas "power only"), on peut manuellement sélectionner le port de son choix et tester la communication. Un coup le port trouvé, appuyer sur "Enregistrer".
+
+L'étape suivante consiste à calibrer les positions d'approches et les séquences de contournage de clou. Pour ce faire, sous l'onglet "Tools", choisir l'option "Calibration". Un menu de calibration devrait apparaitre. Une liste d'options est disponible pour chaque côté du robot. La première étape est de marquer au crayon Sharpie ou d'une quelconque autre manière la position du clou qui est le plus possible au centre du robot (le premier clou aligné entre les supports à moteurs, ou complètement au "Sud" du robot). Ensuite, les options "Envoyer robot à approche X" feront pivoter la table à une position. Il est ensuite possible de désactiver le torque moteur avec le checkbox en bas à gauche pour bouger manuellement (ouioui, avec tes mains) les bras du robot pour placer le bout du "end-effector" juste devant le clou marqué précdemment (1-2 cm devant). Une fois la position désirée atteinte, il faut ré-activer le torque moteurs. En pesant ensuite sur "Calibrer Approche X", le robot enregistrera cette position comme la bonne position d'approche. Il faut ensuite re-calibrer la séquence de contournage en pesant sur "Calibrer Cercle X". Le robot ira se placer à la position d'approche et désactivera autonomement le torque moteurs. Il sera ensuite possible de manuellement bouger l'"end-effector" autour du clou marqué (bouger tranquillement, 3 sec suffit). La calibration est maintenant terminée! Il est possible de re-produire la séquence pour vérifier que tout roule sur des roulettes avec les boutons "Voir Séquence Complète". La calibration doit être effectuée des deux côtés du robot (Est/Ouest). Bravo!
+
+De retour à la fenêtre principale, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/Main_window.jpg" width="512"/>
 
 #### 1.5.2 Fenêtre Paramètres Avancés
-Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poid du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage et le redimenssionnage
+Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poids du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage par exemple.
 
 >[!WARNING]
 >Il est conseillé de bien connaitre ces paramètres avant de les modifiers.
