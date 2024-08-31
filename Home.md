@@ -63,7 +63,7 @@ De retour à la fenêtre principale, il est possible de sélectionner l'image so
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/Main_window.jpg" width="512"/>
 
-#### 1.5.3 Fenêtre Paramètres Avancés
+#### 1.5.2.2 Fenêtre Paramètres Avancés
 Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poids du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage par exemple.
 
 >[!WARNING]
@@ -71,7 +71,7 @@ Dans cette fenêtre, il est possible de modifier certains paramètres soient la 
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/PA_window.jpg" width="512"/> 
 
-#### 1.5.4 Fenêtre Progression
+#### 1.5.2.3 Fenêtre Progression
 C'est dans cette fenêtre que l'état de la progression est affiché. Il est possible de visualier ou devrait être le robot dans le processus et de mettre sur pause le robot. C'est aussi dans cette fenêtre que la couleur à changer sera affiché. Lorsque celle-ci sera affiché, le robot se mettra sur pause automatiquement. Il faudra ensuite changer la couleur et cliquer sur _Resume_ pour repartir le robot. 
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/Progress_window.jpg" width="512"/>
