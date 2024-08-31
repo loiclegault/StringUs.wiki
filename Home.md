@@ -52,15 +52,18 @@ Pour démarrer le GUI, executer le script StringUS/GUI/STRINGUS_GUI.py
 Pour utiliser le GUI, il faut installer la librairie PyQT5 et PIL
 
 #### 1.5.2 Fenêtre Principale
-La fenêtre principale est la page d'accueil du GUI. Lors de la première initialisation du robot ou lors d'un changement de table tournante (changement d'oeuvre), il faut procéder à la calibration du robot. Après avoir démarré le GUI, il est nécessaire de sélectionner le port de communication entre l'ordinateur utilisé et l'arduino. Pour ce faire, sous l'onglet "Tools", choisir "Connection Port". Normalement, l'option "Auto" devrait automatiquement trouver le port relié au microcontrôleur. Au cas où ca ne fonctionne pas, et que l'arduino est bien relié à l'ordinateur par un câble USB-C permettant la communication de données (càd, pas "power only"), on peut manuellement sélectionner le port de son choix et tester la communication. Un coup le port trouvé, appuyer sur "Enregistrer". Il est aussi nécessaire de préciser qu'en ouvrant l'onglet, si la communication est déjà établie, il n'est pas nécessaire de peser sur enregistrer ou même de ré-ouvrir l'onglet "Connection Port".
+La fenêtre principale est la page d'accueil du GUI. 
 
-L'étape suivante consiste à calibrer les positions d'approches et les séquences de contournage de clou. Pour ce faire, sous l'onglet "Tools", choisir l'option "Calibration". Un menu de calibration devrait apparaitre. Une liste d'options est disponible pour chaque côté du robot. La première étape est de marquer au crayon Sharpie ou d'une quelconque autre manière la position du clou qui est le plus possible au centre du robot (le premier clou aligné entre les supports à moteurs, ou complètement au "Sud" du robot). Ensuite, les options "Envoyer robot à approche X" feront pivoter la table à une position. Il est ensuite possible de désactiver le torque moteur avec le checkbox en bas à gauche pour bouger manuellement (ouioui, avec tes mains) les bras du robot pour placer le bout du "end-effector" juste devant le clou marqué précdemment (1-2 cm devant). Une fois la position désirée atteinte, il faut ré-activer le torque moteurs. En pesant ensuite sur "Calibrer Approche X", le robot enregistrera cette position comme la bonne position d'approche. Il faut ensuite re-calibrer la séquence de contournage en pesant sur "Calibrer Cercle X". Le robot ira se placer à la position d'approche et désactivera autonomement le torque moteurs. Il sera ensuite possible de manuellement bouger l'"end-effector" autour du clou marqué (bouger tranquillement, 3 sec suffit). La calibration est maintenant terminée! Il est possible de re-produire la séquence pour vérifier que tout roule sur des roulettes avec les boutons "Voir Séquence Complète". La calibration doit être effectuée des deux côtés du robot (Est/Ouest). Bravo!
+##### 1.5.2.1 Procédure de calibration
+Lors de la première initialisation du robot ou lors d'un changement de table tournante (changement d'oeuvre), il faut procéder à la calibration du robot. Après avoir démarré le GUI, il est nécessaire de sélectionner le port de communication entre l'ordinateur utilisé et l'arduino. Pour ce faire, sous l'onglet _Tools_, choisir _Connection Port_. Normalement, l'option _Auto_ devrait automatiquement trouver le port relié au microcontrôleur. Au cas où ca ne fonctionne pas, et que l'arduino est bien relié à l'ordinateur par un câble USB-C permettant la communication de données (càd, pas _power only_), on peut manuellement sélectionner le port de son choix et tester la communication. Un coup le port trouvé, appuyer sur _Enregistrer_. Il est aussi nécessaire de préciser qu'en ouvrant l'onglet, si la communication est déjà établie, il n'est pas nécessaire de peser sur enregistrer ou même de ré-ouvrir l'onglet _Connection Port_.
 
-De retour à la fenêtre principale, il est possible de sélectionner l'image souhaitée en cliquant sur « Browse » et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant « File » en haut à droit puis « Open ». C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière posisition de l'oeuvre en cours.
+L'étape suivante consiste à calibrer les positions d'approches et les séquences de contournage de clou. Pour ce faire, sous l'onglet _Tools_, choisir l'option _Calibration_. Un menu de calibration devrait apparaitre. Une liste d'options est disponible pour chaque côté du robot. La première étape est de marquer au crayon Sharpie ou d'une quelconque autre manière la position du clou qui est le plus possible au centre du robot (le premier clou aligné entre les supports à moteurs, ou complètement au "Sud" du robot). Ensuite, les options _Envoyer robot à approche X_ feront pivoter la table à une position. Il est ensuite possible de désactiver le torque moteur avec le _checkbox_ en bas à gauche pour bouger manuellement (ouioui, avec tes mains) les bras du robot pour placer le bout du _end-effector_ juste devant le clou marqué précdemment (1-2 cm devant). Une fois la position désirée atteinte, il faut ré-activer le torque moteurs. En pesant ensuite sur _Calibrer Approche X_, le robot enregistrera cette position comme la bonne position d'approche. Il faut ensuite re-calibrer la séquence de contournage en pesant sur _Calibrer Cercle X_. Le robot ira se placer à la position d'approche et désactivera automatiquement le torque moteurs. Il sera ensuite possible de manuellement bouger l'_end-effector_ autour du clou marqué (bouger tranquillement, 3 sec suffit). La calibration est maintenant terminée! Il est possible de re-produire la séquence pour vérifier que tout roule sur des roulettes avec les boutons _Voir Séquence Complète_. La calibration doit être effectuée des deux côtés du robot (Est/Ouest). Bravo!
+
+De retour à la fenêtre principale, il est possible de sélectionner l'image souhaitée en cliquant sur _Browse_ et de rentrer les spécification de l'oeuvre en cours. Il est aussi possible de télecharger des paramètres préalablement enregistrer en cliquant sur le menu déroulant _File_ en haut à droit puis _Open_. C'est aussi à cette endroit que les fichiers peuvent être enregistrés et qu'il est possible de démarrer le robot depuis la dernière position de l'oeuvre en cours.
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/Main_window.jpg" width="512"/>
 
-#### 1.5.2 Fenêtre Paramètres Avancés
+#### 1.5.3 Fenêtre Paramètres Avancés
 Dans cette fenêtre, il est possible de modifier certains paramètres soient la séquence de fil, la grosseur du fil, le poids du fil par pixel et la modification des couleurs pré-selectionnées. Il est aussi possible de faire des modifications d'images comme le recadrage par exemple.
 
 >[!WARNING]
@@ -68,8 +71,8 @@ Dans cette fenêtre, il est possible de modifier certains paramètres soient la 
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/PA_window.jpg" width="512"/> 
 
-#### 1.5.2 Fenêtre Progression
-C'est dans cette fenêtre que l'état de la progression est affiché. Il est possible de visualier ou devrait être le robot dans le processus et de mettre sur pause le robot. C'est aussi dans cette fenêtre que la couleur à changer sera affiché. Lorsque celle-ci sera affiché, le robot se mettra sur pause automatiquement. Il faudra ensuite changer la couleur et cliquer sur « Resume » pour repartir le robot. 
+#### 1.5.4 Fenêtre Progression
+C'est dans cette fenêtre que l'état de la progression est affiché. Il est possible de visualier ou devrait être le robot dans le processus et de mettre sur pause le robot. C'est aussi dans cette fenêtre que la couleur à changer sera affiché. Lorsque celle-ci sera affiché, le robot se mettra sur pause automatiquement. Il faudra ensuite changer la couleur et cliquer sur _Resume_ pour repartir le robot. 
 
 <img src="https://github.com/Cloclo222/StringUs/blob/main/Documents/Images/Progress_window.jpg" width="512"/>
 
@@ -103,7 +106,7 @@ Le projet utilise une combinaison de pièces imprimées 3D, de pièces de bois d
 
 
 >[!WARNING]
->C'est vraiment ardu installer les clous, mais ca vaut la peine :)
+>C'est vraiment ardu d'installer les clous, mais ca en vaut la peine :)
 
 
 
