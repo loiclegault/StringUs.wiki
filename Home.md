@@ -29,7 +29,10 @@ Afin de pouvoir compiler le code de la carte OpenCR, il est nécessaire d'instal
 
 3. Installer les libraires
 
-### 1.3 Librairies nécessaires
+### 1.3.1 Distribution
+Pour executer le programme vous pouvez télécharger le dossier dist.zip, l'extraire, et double-clicker sur StringUS.exe. Ce dossier contient déjà un environnement python et tous les dépendances. Si vous voulez executer le programme dans votre propre environnement python, télécharger le git et passer à la section suivante.
+
+### 1.3.2 Librairies nécessaires
 - PyQt5
 - opencv-python
 - csv
